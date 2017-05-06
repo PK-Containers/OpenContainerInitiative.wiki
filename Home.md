@@ -2,8 +2,8 @@
 
 ## Management
 1. [[Technical Oversight Board|https://github.com/opencontainers/tob]]
-2. [[Project Template|https://github.com/opencontainers/project-template]]
-3. [[Certification|https://github.com/opencontainers/certification]]
+1. [[Project Template|https://github.com/opencontainers/project-template]]
+1. [[Certification|https://github.com/opencontainers/certification]]
 
 ## Community
    [[Community|https://www.opencontainers.org/community]]
